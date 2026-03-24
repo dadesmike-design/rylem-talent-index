@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JXEZQFCJ5W"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-JXEZQFCJ5W');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Qualified — Rylem Talent Index</title>
+<meta name="description" content="Answer a few questions and get matched to active opportunities. Skip the resume black hole — get submitted within 24 hours.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">Rylem <span>Talent Index</span></a>
+    <div class="nav-links">
+      <a href="index.html#roles">Open Roles</a>
+      <a href="index.html#guides">Career Guides</a>
+      <a href="index.html#insights">Market Insights</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <h1>Get Qualified</h1>
+    <p>4 quick steps. If you're a fit, we'll get you submitted within 24 hours — no resume black hole.</p>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <div class="form-container">
+      <div class="progress-bar"><div class="progress-fill" style="width:25%"></div></div>
+
+      <form id="qualifyForm">
+
+        <!-- Step 1: What You're Looking For -->
+        <div class="form-step active">
+          <h3>What are you looking for?</h3>
+          <p>Tell us about the type of role you're targeting.</p>
+          <div class="form-group">
+            <label for="target_role">Target Role / Title</label>
+            <input type="text" id="target_role" name="target_role" placeholder="e.g. Financial Analyst, Executive Assistant, Cloud Engineer" required>
+          </div>
+          <div class="form-group">
+            <label for="vertical">Practice Area</label>
+            <select id="vertical" name="vertical" required>
+              <option value="">Select one...</option>
+              <option value="IT / Technology">IT / Technology</option>
+              <option value="Finance / Accounting">Finance / Accounting</option>
+              <option value="Marketing / Creative">Marketing / Creative</option>
+              <option value="HR / People Ops">HR / People Ops</option>
+              <option value="Admin / Executive Support">Admin / Executive Support</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="work_type">Work Arrangement</label>
+            <select id="work_type" name="work_type">
+              <option value="">Any</option>
+              <option value="Remote">Remote</option>
+              <option value="Hybrid">Hybrid</option>
+              <option value="On-site">On-site</option>
+            </select>
+          </div>
+          <div class="form-nav">
+            <div></div>
+            <button type="button" class="btn btn-primary btn-next">Next →</button>
+          </div>
+        </div>
+
+        <!-- Step 2: Your Experience -->
+        <div class="form-step">
+          <h3>Your Experience</h3>
+          <p>Help us understand your background so we can match you accurately.</p>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="years_exp">Years of Experience</label>
+              <select id="years_exp" name="years_exp" required>
+                <option value="">Select...</option>
+                <option value="0-2">0–2 years</option>
+                <option value="3-5">3–5 years</option>
+                <option value="6-10">6–10 years</option>
+                <option value="10+">10+ years</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contract_open">Open to Contract Roles?</label>
+              <select id="contract_open" name="contract_open" required>
+                <option value="">Select...</option>
+                <option value="Yes">Yes</option>
+                <option value="No - Direct Hire Only">No — Direct Hire Only</option>
+                <option value="Either">Either Works</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="tools">Key Tools / Systems / Skills</label>
+            <input type="text" id="tools" name="tools" placeholder="e.g. SAP, Excel, AWS, Salesforce, Concur, Power BI">
+          </div>
+          <div class="form-group">
+            <label for="industries">Industries Worked In</label>
+            <input type="text" id="industries" name="industries" placeholder="e.g. Tech, Healthcare, Finance, Manufacturing">
+          </div>
+          <div class="form-nav">
+            <button type="button" class="btn btn-outline-white btn-back" style="color:var(--navy); border-color:var(--gray-200);">← Back</button>
+            <button type="button" class="btn btn-primary btn-next">Next →</button>
+          </div>
+        </div>
+
+        <!-- Step 3: Availability -->
+        <div class="form-step">
+          <h3>Availability & Logistics</h3>
+          <p>When can you start and where are you located?</p>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="availability">Earliest Start Date</label>
+              <select id="availability" name="availability" required>
+                <option value="">Select...</option>
+                <option value="Immediately">Immediately</option>
+                <option value="2 weeks">2 Weeks Notice</option>
+                <option value="1 month">1 Month</option>
+                <option value="Flexible">Flexible</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="location">Current Location</label>
+              <input type="text" id="location" name="location" placeholder="City, State" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="rate_range">Desired Rate / Salary Range</label>
+            <input type="text" id="rate_range" name="rate_range" placeholder="e.g. $50-65/hr or $90K-110K">
+          </div>
+          <div class="form-nav">
+            <button type="button" class="btn btn-outline-white btn-back" style="color:var(--navy); border-color:var(--gray-200);">← Back</button>
+            <button type="button" class="btn btn-primary btn-next">Next →</button>
+          </div>
+        </div>
+
+        <!-- Step 4: Contact -->
+        <div class="form-step">
+          <h3>Last Step — How Do We Reach You?</h3>
+          <p>We'll only contact you about relevant matches. No spam.</p>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="first_name">First Name</label>
+              <input type="text" id="first_name" name="first_name" required>
+            </div>
+            <div class="form-group">
+              <label for="last_name">Last Name</label>
+              <input type="text" id="last_name" name="last_name" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone (optional)</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+          </div>
+          <div class="form-group">
+            <label for="linkedin">LinkedIn URL (optional)</label>
+            <input type="url" id="linkedin" name="linkedin" placeholder="https://linkedin.com/in/yourname">
+          </div>
+          <div class="form-nav">
+            <button type="button" class="btn btn-outline-white btn-back" style="color:var(--navy); border-color:var(--gray-200);">← Back</button>
+            <button type="submit" class="btn btn-primary btn-submit">Submit & Get Qualified →</button>
+          </div>
+        </div>
+
+        <!-- Confirmation -->
+        <div class="form-step">
+          <div style="text-align:center; padding: 40px 0;">
+            <div class="confirm-check">✓</div>
+            <h2>You're In</h2>
+            <p style="color:var(--gray-600); margin: 16px auto; max-width: 420px;">We've received your information. If there's a match, you'll hear from our team within 24 hours — no ghosting.</p>
+            <a href="index.html" class="btn btn-primary" style="margin-top:24px;">Back to Talent Index</a>
+          </div>
+        </div>
+
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand"><strong>Rylem Talent Index</strong> · Powered by Rylem Staffing</div>
+      <div class="footer-links">
+        <a href="https://rylem.com" target="_blank">rylem.com</a>
+        <a href="index.html#roles">Open Roles</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
