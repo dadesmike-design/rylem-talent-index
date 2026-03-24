@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JXEZQFCJ5W"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-JXEZQFCJ5W');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loading... | Rylem Talent Index</title>
+<meta name="description" content="View job details and get qualified in 24 hours. Rylem Talent Index — curated opportunities, not job board noise.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="../" class="nav-logo">Rylem <span>Talent Index</span></a>
+    <div class="nav-links">
+      <a href="../index.html#roles">Open Roles</a>
+      <a href="../index.html#guides">Guides</a>
+      <a href="../apply.html" class="nav-cta">Get Qualified →</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page-header" id="job-header">
+  <div class="container">
+    <div class="back-link"><a href="../index.html#roles" style="color:rgba(255,255,255,0.5);font-size:0.85rem;">← Back to all roles</a></div>
+    <h1 id="job-title">Loading...</h1>
+    <p id="job-company-industry"></p>
+    <div class="tag-row" id="job-tags"></div>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <div class="content-section" id="job-content">
+      <div class="loading-state">Loading job details...</div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand"><strong>Rylem Talent Index</strong> · Powered by Rylem Staffing · 18 Years, 100K+ Candidates</div>
+      <div class="footer-links">
+        <a href="https://rylem.com" target="_blank">rylem.com</a>
+        <a href="../apply.html">Get Qualified</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function() {
+  const params = new URLSearchParams(window.location.search);
+  const jobId = params.get('id');
+  if (!jobId) { window.location.href = '../index.html#roles'; return; }
+
+  fetch('../data/jobs.json')
+    .then(r => r.json())
+    .then(jobs => {
+      const job = jobs.find(j => j.id === jobId);
+      if (!job) { window.location.href = '../index.html#roles'; return; }
+
+      // Update page title and meta
+      document.title = job.title + ' at ' + job.company + ' | Rylem Talent Index';
+      document.querySelector('meta[name="description"]').content =
+        job.title + ' — ' + job.salary + ' ' + job.locationType + '. ' + job.description.slice(0, 150);
+
+      // Structured data for SEO
+      const ld = document.createElement('script');
+      ld.type = 'application/ld+json';
+      ld.textContent = JSON.stringify({
+        "@context": "https://schema.org/",
+        "@type": "JobPosting",
+        "title": job.title,
+        "description": job.description,
+        "datePosted": job.posted,
+        "validThrough": new Date(new Date(job.posted).getTime() + 90*24*60*60*1000).toISOString().split('T')[0],
+        "employmentType": "CONTRACTOR",
+        "hiringOrganization": {
+          "@type": "Organization",
+          "name": "Rylem Staffing",
+          "sameAs": "https://rylem.com"
+        },
+        "jobLocation": {
+          "@type": "Place",
+          "address": { "@type": "PostalAddress", "addressLocality": "Seattle", "addressRegion": "WA", "addressCountry": "US" }
+        },
+        "baseSalary": job.salaryMin ? {
+          "@type": "MonetaryAmount",
+          "currency": "USD",
+          "value": { "@type": "QuantitativeValue", "minValue": job.salaryMin, "maxValue": job.salaryMax, "unitText": "YEAR" }
+        } : undefined
+      });
+      document.head.appendChild(ld);
+
+      // Header
+      document.getElementById('job-title').textContent = job.title;
+      document.getElementById('job-company-industry').textContent = job.company + ' · ' + job.industry;
+      document.getElementById('job-tags').innerHTML =
+        '<span class="tag">💰 ' + job.salary + '</span>' +
+        '<span class="tag">📍 ' + job.locationType + '</span>' +
+        '<span class="tag">📄 ' + job.type + '</span>' +
+        '<span class="tag">🏢 ' + job.location + '</span>';
+
+      // Content
+      let html = '<h2>About This Role</h2><p>' + job.description + '</p>';
+
+      html += '<h2>What You Need</h2><ul>' +
+        job.requirements.map(r => '<li>' + r + '</li>').join('') + '</ul>';
+
+      if (job.highlights && job.highlights.length) {
+        html += '<h2>Why This Role Stands Out</h2><ul>' +
+          job.highlights.map(h => '<li>' + h + '</li>').join('') + '</ul>';
+      }
+
+      html += '<h2>Compensation & Details</h2><ul>' +
+        '<li><strong>Salary Range:</strong> ' + job.salary + '</li>' +
+        '<li><strong>Location:</strong> ' + job.location + ' (' + job.locationType + ')</li>' +
+        '<li><strong>Type:</strong> ' + job.type + '</li>' +
+        '<li><strong>Vertical:</strong> ' + job.vertical + '</li>' +
+        '</ul>';
+
+      html += '<div class="cta-block">' +
+        '<h2>Get Submitted in 24 Hours</h2>' +
+        '<p>We don\'t post and pray. If you\'re qualified, we get you in front of the hiring manager — fast.</p>' +
+        '<a href="../apply.html" class="btn btn-white btn-lg">Get Qualified Now →</a>' +
+        '</div>';
+
+      // Related roles
+      const related = jobs.filter(j => j.id !== jobId && (j.company === job.company || j.vertical === job.vertical)).slice(0, 3);
+      if (related.length) {
+        html += '<h2 style="margin-top:64px;">Similar Opportunities</h2><div class="card-grid col-3" style="margin-top:24px;">' +
+          related.map(r => `
+            <a href="detail.html?id=${r.id}" class="card" style="text-decoration:none;color:inherit;">
+              <div class="card-icon">${r.icon}</div>
+              <div class="card-company">${r.company}</div>
+              <h3>${r.title}</h3>
+              <div class="card-meta">
+                <span>💰 ${r.salary}</span>
+                <span>📍 ${r.locationType}</span>
+              </div>
+              <span class="card-link">View Details →</span>
+            </a>
+          `).join('') + '</div>';
+      }
+
+      document.getElementById('job-content').innerHTML = html;
+    })
+    .catch(() => {
+      document.getElementById('job-content').innerHTML = '<p>Unable to load job details. <a href="../index.html#roles">Browse all roles</a></p>';
+    });
+})();
+</script>
+
+</body>
+</html>

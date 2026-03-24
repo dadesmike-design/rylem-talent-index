@@ -1,0 +1,553 @@
+[
+  {
+    "id": "circle-director-product-marketing",
+    "title": "Director, Product Marketing",
+    "company": "Circle",
+    "industry": "Fintech / Blockchain / Payments",
+    "icon": "🚀",
+    "description": "Lead and scale a global product marketing team for digital assets and liquidity products. Define product vision, positioning, GTM strategy, and competitive intelligence.",
+    "location": "Seattle, WA",
+    "locationType": "In-Office or Remote",
+    "type": "Contract",
+    "salary": "$233K–$290K",
+    "salaryMin": 233000,
+    "salaryMax": 290000,
+    "vertical": "Marketing",
+    "posted": "2026-03-24",
+    "requirements": [
+      "10+ years product marketing experience, 5+ leading teams",
+      "Deep understanding of fintech, payments, or blockchain",
+      "GTM strategy development and execution at scale",
+      "Competitive intelligence and market analysis",
+      "Cross-functional leadership with product, BD, and sales"
+    ],
+    "highlights": [
+      "Circle is the company behind USDC — the second-largest stablecoin",
+      "They're hiring 5+ marketing roles in Seattle right now — building a full org",
+      "Massive brand recognition in crypto/fintech with enterprise clients"
+    ],
+    "tags": ["Marketing", "Director-Level", "Fintech", "Crypto"]
+  },
+  {
+    "id": "circle-sr-product-marketing-payments",
+    "title": "Sr. Product Marketing Manager — Payments",
+    "company": "Circle",
+    "industry": "Fintech / Blockchain / Payments",
+    "icon": "💳",
+    "description": "Lead go-to-market strategy and execution for Circle's payments products. Partner with product, BD, and marketing to validate markets, craft messaging, and launch globally.",
+    "location": "Seattle, WA",
+    "locationType": "In-Office or Remote",
+    "type": "Contract",
+    "salary": "$185K–$238K",
+    "salaryMin": 185000,
+    "salaryMax": 238000,
+    "vertical": "Marketing",
+    "posted": "2026-03-24",
+    "requirements": [
+      "7+ years B2B product marketing, payments or fintech preferred",
+      "GTM launch experience with developer/enterprise products",
+      "Strong messaging and positioning skills",
+      "Data-driven campaign analysis and optimization",
+      "Experience with blockchain/crypto rails a plus"
+    ],
+    "highlights": [
+      "Own GTM for one of the largest payments networks in crypto",
+      "Work with cutting-edge stablecoin and blockchain infrastructure",
+      "High-visibility role with direct impact on revenue growth"
+    ],
+    "tags": ["Marketing", "Senior", "Payments", "Fintech"]
+  },
+  {
+    "id": "circle-sr-product-marketing-liquidity",
+    "title": "Sr. Product Marketing Manager — Liquidity",
+    "company": "Circle",
+    "industry": "Fintech / Blockchain / Payments",
+    "icon": "💰",
+    "description": "Lead GTM and product marketing for Circle's Liquidity product pillar. Define positioning, craft messaging, execute launches, enable sales and partners.",
+    "location": "Seattle, WA",
+    "locationType": "In-Office or Remote",
+    "type": "Contract",
+    "salary": "$145K–$193K",
+    "salaryMin": 145000,
+    "salaryMax": 193000,
+    "vertical": "Marketing",
+    "posted": "2026-03-24",
+    "requirements": [
+      "5+ years product marketing in fintech, payments, or DeFi",
+      "Launch execution and cross-functional coordination",
+      "Competitive intelligence and market positioning",
+      "Sales enablement and partner marketing experience",
+      "Familiarity with stablecoins, crypto rails, and DeFi"
+    ],
+    "highlights": [
+      "Shape the narrative around USDC liquidity products",
+      "Cross-functional role spanning product, sales, and partnerships",
+      "Growing team with strong leadership backing"
+    ],
+    "tags": ["Marketing", "Senior", "DeFi", "Fintech"]
+  },
+  {
+    "id": "coreweave-sr-production-engineer",
+    "title": "Senior Production Engineer",
+    "company": "CoreWeave",
+    "industry": "Cloud / AI Infrastructure",
+    "icon": "⚡",
+    "description": "Build scalable distributed systems and data infrastructure for AI operations. Ensure high reliability and performance for GPU cloud workloads serving the largest AI companies.",
+    "location": "Seattle, WA",
+    "locationType": "In-Office",
+    "type": "Contract",
+    "salary": "$139K–$204K",
+    "salaryMin": 139000,
+    "salaryMax": 204000,
+    "vertical": "IT",
+    "posted": "2026-03-24",
+    "requirements": [
+      "5+ years building and operating distributed systems at scale",
+      "Deep Kubernetes and container orchestration experience",
+      "Python proficiency for automation and data pipelines",
+      "Experience with microservices architecture and observability",
+      "Background in AI/ML infrastructure a strong plus"
+    ],
+    "highlights": [
+      "CoreWeave is one of the fastest-growing GPU cloud providers",
+      "Building infrastructure that powers the AI revolution",
+      "Seattle office expanding rapidly — ground floor opportunity"
+    ],
+    "tags": ["IT", "Senior", "AI Infrastructure", "Kubernetes"]
+  },
+  {
+    "id": "coreweave-bare-metal-support",
+    "title": "Bare Metal Support Engineer",
+    "company": "CoreWeave",
+    "industry": "Cloud / AI Infrastructure",
+    "icon": "🔧",
+    "description": "Provide support and maintenance for CoreWeave's GPU fleet. Diagnose hardware and software issues, collaborate with engineering teams, and improve performance across NVIDIA GPU infrastructure.",
+    "location": "Seattle, WA",
+    "locationType": "In-Office",
+    "type": "Contract",
+    "salary": "$83K–$110K",
+    "salaryMin": 83000,
+    "salaryMax": 110000,
+    "vertical": "IT",
+    "posted": "2026-03-24",
+    "requirements": [
+      "3+ years hardware support experience (servers, GPUs)",
+      "Linux administration (Ubuntu, CentOS)",
+      "NVIDIA GPU technology and troubleshooting",
+      "Dell and Supermicro server systems experience",
+      "Scripting (Bash, Python, Ansible)"
+    ],
+    "highlights": [
+      "Hands-on with the most advanced GPU hardware in the industry",
+      "CoreWeave is scaling data centers across the US",
+      "Great entry point into the AI infrastructure space"
+    ],
+    "tags": ["IT", "Mid-Level", "Hardware", "GPU"]
+  },
+  {
+    "id": "coreweave-sr-financial-analyst",
+    "title": "Senior Financial Analyst",
+    "company": "CoreWeave",
+    "industry": "Cloud / AI Infrastructure",
+    "icon": "📊",
+    "description": "Lead financial planning, forecasting, and analytics for data center operations. Collaborate cross-functionally and support executive decision-making at a hyper-growth cloud company.",
+    "location": "Seattle, WA",
+    "locationType": "In-Office",
+    "type": "Contract",
+    "salary": "$115K–$168K",
+    "salaryMin": 115000,
+    "salaryMax": 168000,
+    "vertical": "Finance",
+    "posted": "2026-03-24",
+    "requirements": [
+      "4+ years FP&A or corporate finance experience",
+      "Financial modeling and forecasting expertise",
+      "Excel power user, Tableau/NetSuite experience preferred",
+      "Data center or infrastructure cost modeling a plus",
+      "Strong communication skills for executive reporting"
+    ],
+    "highlights": [
+      "Finance role at one of the hottest AI infrastructure companies",
+      "Data center ops finance — unique and high-demand specialty",
+      "Hyper-growth environment with massive capital deployment"
+    ],
+    "tags": ["Finance", "Senior", "FP&A", "AI Infrastructure"]
+  },
+  {
+    "id": "sofi-staff-software-engineer",
+    "title": "Staff Software Engineer — Insurance Platform",
+    "company": "SoFi",
+    "industry": "Fintech / Financial Services",
+    "icon": "💻",
+    "description": "Lead development of a next-gen Insurance platform at SoFi. Shape architecture, mentor engineers, and focus on scalability, performance, and security for financial products.",
+    "location": "Seattle, WA",
+    "locationType": "Hybrid",
+    "type": "Contract",
+    "salary": "$180K–$250K",
+    "salaryMin": 180000,
+    "salaryMax": 250000,
+    "vertical": "IT",
+    "posted": "2026-03-24",
+    "requirements": [
+      "8+ years software engineering, Java/Kotlin preferred",
+      "AWS, Kubernetes, CI/CD pipeline architecture",
+      "PostgreSQL and distributed systems design",
+      "Spring framework and microservices patterns",
+      "Technical leadership and mentoring experience"
+    ],
+    "highlights": [
+      "SoFi is a publicly-traded fintech with 8M+ members",
+      "Building a new insurance product line from scratch",
+      "Staff-level role with architecture ownership"
+    ],
+    "tags": ["IT", "Staff Engineer", "Java", "Fintech"]
+  },
+  {
+    "id": "sofi-sr-lifecycle-marketing",
+    "title": "Senior Lifecycle Marketing Manager — Home Loans",
+    "company": "SoFi",
+    "industry": "Fintech / Financial Services",
+    "icon": "📬",
+    "description": "Develop comprehensive lifecycle marketing strategies for Home Loans. Drive customer engagement through personalized campaigns across email, push, SMS, and in-app channels.",
+    "location": "Seattle, WA",
+    "locationType": "Hybrid",
+    "type": "Contract",
+    "salary": "$140K–$180K",
+    "salaryMin": 140000,
+    "salaryMax": 180000,
+    "vertical": "Marketing",
+    "posted": "2026-03-24",
+    "requirements": [
+      "6+ years lifecycle or CRM marketing experience",
+      "Multi-channel campaign strategy (email, SMS, push, in-app)",
+      "AI-driven insights and machine learning-based personalization",
+      "Performance analysis and A/B testing expertise",
+      "Fintech or financial services background preferred"
+    ],
+    "highlights": [
+      "Own the full lifecycle for SoFi's $B+ home loans business",
+      "AI/ML-driven marketing with cutting-edge personalization",
+      "High-visibility role in a well-funded public fintech"
+    ],
+    "tags": ["Marketing", "Senior", "Lifecycle", "Fintech"]
+  },
+  {
+    "id": "headway-director-data-science",
+    "title": "Director, Data Science — Payer Group",
+    "company": "Headway",
+    "industry": "Healthtech / Mental Health",
+    "icon": "🧠",
+    "description": "Lead insights and data science strategies for the Payer Group at Headway. Drive analytics to improve patient outcomes and collaborate with cross-functional stakeholders.",
+    "location": "Seattle, WA",
+    "locationType": "In-Office",
+    "type": "Contract",
+    "salary": "$216K–$254K",
+    "salaryMin": 216000,
+    "salaryMax": 254000,
+    "vertical": "IT",
+    "posted": "2026-03-24",
+    "requirements": [
+      "8+ years data science/analytics leadership",
+      "Python, R, SQL, Snowflake, dbt, Looker proficiency",
+      "Healthcare or insurance data experience strongly preferred",
+      "Team leadership and strategy development",
+      "Stakeholder management at executive level"
+    ],
+    "highlights": [
+      "Headway is transforming mental healthcare access in the US",
+      "Director-level role building out the data org",
+      "High-impact work — your models directly affect patient outcomes"
+    ],
+    "tags": ["IT", "Director-Level", "Data Science", "Healthtech"]
+  },
+  {
+    "id": "headway-sr-hrbp",
+    "title": "Senior HR Business Partner",
+    "company": "Headway",
+    "industry": "Healthtech / Mental Health",
+    "icon": "👥",
+    "description": "Shape people strategy for key teams. Provide strategic counsel, drive talent programs, and enhance employee experience using data-driven insights at a high-growth healthtech.",
+    "location": "Seattle, WA",
+    "locationType": "Remote",
+    "type": "Contract",
+    "salary": "$146K–$215K",
+    "salaryMin": 146000,
+    "salaryMax": 215000,
+    "vertical": "HR",
+    "posted": "2026-03-24",
+    "requirements": [
+      "7+ years HRBP experience, preferably in tech/healthtech",
+      "Strategic people planning and org design",
+      "Performance management and talent development programs",
+      "Data-driven decision making and workforce analytics",
+      "Executive stakeholder management"
+    ],
+    "highlights": [
+      "Headway is one of the fastest-growing healthtech companies",
+      "Remote-friendly with strong mission-driven culture",
+      "Shaping people strategy during hyper-growth phase"
+    ],
+    "tags": ["HR", "Senior", "HRBP", "Healthtech"]
+  },
+  {
+    "id": "rula-sr-strategic-finance",
+    "title": "Senior Strategic Finance Manager",
+    "company": "Rula",
+    "industry": "Healthtech / Telehealth",
+    "icon": "📈",
+    "description": "Guide Rula's growth by partnering with Sales, Marketing, and Revenue Operations. Provide actionable financial insights and develop strategic forecasts for a growth-stage telehealth platform.",
+    "location": "Seattle, WA",
+    "locationType": "Remote",
+    "type": "Contract",
+    "salary": "$178K–$199K",
+    "salaryMin": 178000,
+    "salaryMax": 199000,
+    "vertical": "Finance",
+    "posted": "2026-03-24",
+    "requirements": [
+      "6+ years strategic finance or FP&A experience",
+      "Financial modeling, forecasting, and scenario analysis",
+      "Cross-functional partnership with GTM teams",
+      "SaaS/healthtech metrics and unit economics",
+      "Excel and Google Sheets expertise"
+    ],
+    "highlights": [
+      "Rula is a leading telehealth platform expanding rapidly",
+      "Strategic finance role with direct C-suite visibility",
+      "Remote-friendly with competitive compensation"
+    ],
+    "tags": ["Finance", "Senior", "Strategic Finance", "Healthtech"]
+  },
+  {
+    "id": "rula-sr-hrbp",
+    "title": "Senior HR Business Partner — Engineering",
+    "company": "Rula",
+    "industry": "Healthtech / Telehealth",
+    "icon": "🤝",
+    "description": "Serve as strategic HR advisor to Engineering and Product leadership. Drive performance management, strategic hiring, career development, and people analytics to scale the technical org.",
+    "location": "Seattle, WA",
+    "locationType": "Remote",
+    "type": "Contract",
+    "salary": "$156K–$174K",
+    "salaryMin": 156000,
+    "salaryMax": 174000,
+    "vertical": "HR",
+    "posted": "2026-03-24",
+    "requirements": [
+      "6+ years HRBP experience supporting engineering orgs",
+      "Performance management and career framework design",
+      "Strategic hiring and workforce planning",
+      "People analytics and data-driven HR",
+      "Coaching leaders through rapid organizational growth"
+    ],
+    "highlights": [
+      "Partner directly with Engineering and Product VPs",
+      "Growth-stage company — shape HR practices from the ground up",
+      "Fully remote with strong mission-driven culture"
+    ],
+    "tags": ["HR", "Senior", "HRBP", "Engineering"]
+  },
+  {
+    "id": "crowdstrike-product-marketing-ai",
+    "title": "Product Marketing Manager — Charlotte AI",
+    "company": "CrowdStrike",
+    "industry": "Cybersecurity",
+    "icon": "🛡️",
+    "description": "Shape product messaging for Charlotte AI, CrowdStrike's AI security assistant. Lead marketing initiatives and develop go-to-market strategies for AI-powered cybersecurity products.",
+    "location": "Seattle, WA",
+    "locationType": "Remote or Hybrid",
+    "type": "Contract",
+    "salary": "$125K–$180K",
+    "salaryMin": 125000,
+    "salaryMax": 180000,
+    "vertical": "Marketing",
+    "posted": "2026-03-24",
+    "requirements": [
+      "5+ years product marketing, cybersecurity or AI preferred",
+      "GTM strategy and competitive positioning",
+      "Cross-functional collaboration with product and sales",
+      "Content creation and thought leadership",
+      "Customer adoption and engagement programs"
+    ],
+    "highlights": [
+      "CrowdStrike is the #1 endpoint security platform globally",
+      "Marketing their flagship AI product — Charlotte AI",
+      "High-profile role at the intersection of AI and cybersecurity"
+    ],
+    "tags": ["Marketing", "Senior", "AI", "Cybersecurity"]
+  },
+  {
+    "id": "coinbase-sr-finance-transformation",
+    "title": "Senior Manager, Finance Transformation",
+    "company": "Coinbase",
+    "industry": "Crypto / Fintech",
+    "icon": "🔄",
+    "description": "Lead finance automation projects and manage senior stakeholders. Drive compliance, oversee team mentorship, and implement AI/ML-driven finance tools at one of the largest crypto exchanges.",
+    "location": "Seattle, WA",
+    "locationType": "Remote",
+    "type": "Contract",
+    "salary": "$184K–$242K",
+    "salaryMin": 184000,
+    "salaryMax": 242000,
+    "vertical": "Finance",
+    "posted": "2026-03-24",
+    "requirements": [
+      "8+ years finance transformation or systems implementation",
+      "ERP systems (NetSuite), Anaplan, and automation tools",
+      "AI/ML and RPA implementation experience",
+      "Project management and senior stakeholder engagement",
+      "Compliance and SOX experience preferred"
+    ],
+    "highlights": [
+      "Coinbase is the largest US crypto exchange — publicly traded",
+      "Modernizing the entire finance stack with AI/automation",
+      "Senior leadership role with broad organizational impact"
+    ],
+    "tags": ["Finance", "Senior Manager", "Transformation", "Crypto"]
+  },
+  {
+    "id": "dropbox-director-finance-systems",
+    "title": "Director of Finance Systems",
+    "company": "Dropbox",
+    "industry": "Cloud / Productivity SaaS",
+    "icon": "📁",
+    "description": "Lead the modernization of Dropbox's Finance technology stack. Ensure system reliability, SOX compliance, and strategic alignment across Oracle ERP, Salesforce, and AI-driven analytics.",
+    "location": "Seattle, WA",
+    "locationType": "Remote",
+    "type": "Contract",
+    "salary": "$214K–$290K",
+    "salaryMin": 214000,
+    "salaryMax": 290000,
+    "vertical": "Finance",
+    "posted": "2026-03-24",
+    "requirements": [
+      "10+ years finance systems or IT finance leadership",
+      "Oracle ERP, EPM, OAC implementation experience",
+      "SOX compliance and audit readiness",
+      "Salesforce, API integrations, and RPA",
+      "AI-driven analytics and finance transformation"
+    ],
+    "highlights": [
+      "Dropbox has 700M+ registered users — household name",
+      "Full ownership of the finance tech stack modernization",
+      "Director-level with significant budget and team"
+    ],
+    "tags": ["Finance", "Director-Level", "ERP", "SaaS"]
+  },
+  {
+    "id": "cedar-head-strategic-finance",
+    "title": "Head of Strategic Finance",
+    "company": "Cedar",
+    "industry": "Fintech / Healthtech",
+    "icon": "🏥",
+    "description": "Enterprise-level financial strategy, executive decision support, corporate development, and team mentorship at a high-growth healthcare fintech company.",
+    "location": "Seattle, WA",
+    "locationType": "Remote",
+    "type": "Contract",
+    "salary": "$214K–$280K",
+    "salaryMin": 214000,
+    "salaryMax": 280000,
+    "vertical": "Finance",
+    "posted": "2026-03-24",
+    "requirements": [
+      "10+ years strategic finance or investment banking",
+      "Financial modeling expertise for SaaS/healthtech",
+      "Corporate development and M&A experience",
+      "C-suite reporting and board presentation skills",
+      "Healthcare or fintech industry background"
+    ],
+    "highlights": [
+      "Cedar is transforming healthcare billing — $500M+ raised",
+      "VP-level role with direct CEO and board interaction",
+      "Massive TAM in healthcare payments"
+    ],
+    "tags": ["Finance", "VP-Level", "Strategic Finance", "Healthtech"]
+  },
+  {
+    "id": "arctic-wolf-deployment-pm",
+    "title": "Deployment Project Manager",
+    "company": "Arctic Wolf",
+    "industry": "Cybersecurity",
+    "icon": "🐺",
+    "description": "Drive implementation of Arctic Wolf's managed security services. Ensure project delivery quality and facilitate communication between customers and technical teams.",
+    "location": "Seattle, WA",
+    "locationType": "Remote",
+    "type": "Contract",
+    "salary": "$60K–$176K",
+    "salaryMin": 60000,
+    "salaryMax": 176000,
+    "vertical": "IT",
+    "posted": "2026-03-24",
+    "requirements": [
+      "3+ years IT project management, cybersecurity preferred",
+      "Customer-facing implementation experience",
+      "Salesforce and project management tools",
+      "Understanding of managed security services",
+      "Strong communication and stakeholder management"
+    ],
+    "highlights": [
+      "Arctic Wolf is a leader in managed detection and response",
+      "Customer-facing role with high autonomy",
+      "Cybersecurity is one of the fastest-growing sectors"
+    ],
+    "tags": ["IT", "Project Management", "Cybersecurity", "Remote"]
+  },
+  {
+    "id": "chewy-sr-product-analyst",
+    "title": "Senior Product Analyst — Digital Advertising",
+    "company": "Chewy",
+    "industry": "eCommerce / Pet / Retail",
+    "icon": "🐾",
+    "description": "Translate business needs into insights, build dashboards, and support analytics for revenue-driving digital advertising initiatives at one of the largest pet eCommerce companies.",
+    "location": "Seattle, WA",
+    "locationType": "Hybrid",
+    "type": "Contract",
+    "salary": "$111K–$176K",
+    "salaryMin": 111000,
+    "salaryMax": 176000,
+    "vertical": "IT",
+    "posted": "2026-03-24",
+    "requirements": [
+      "4+ years product or business analytics experience",
+      "SQL, Snowflake, Tableau proficiency",
+      "Digital advertising analytics and attribution",
+      "Airflow and data pipeline experience a plus",
+      "Stakeholder communication and insight presentation"
+    ],
+    "highlights": [
+      "Chewy has $11B+ annual revenue and growing",
+      "Analytics for their rapidly expanding ad platform",
+      "Seattle hybrid office — great eCommerce experience"
+    ],
+    "tags": ["IT", "Analytics", "eCommerce", "Advertising"]
+  },
+  {
+    "id": "dla-piper-hr-compliance-manager",
+    "title": "HR Compliance Manager",
+    "company": "DLA Piper",
+    "industry": "Legal / Professional Services",
+    "icon": "⚖️",
+    "description": "Lead employment compliance at a global law firm. Ensure adherence to laws and policies through audits, training, and risk assessments while collaborating with leadership.",
+    "location": "Seattle, WA",
+    "locationType": "In-Office",
+    "type": "Contract",
+    "salary": "$113K–$166K",
+    "salaryMin": 113000,
+    "salaryMax": 166000,
+    "vertical": "HR",
+    "posted": "2026-03-24",
+    "requirements": [
+      "7+ years HR compliance or employment law experience",
+      "HRIS systems expertise (Workday preferred)",
+      "Audit management and risk assessment",
+      "Employment law knowledge across multiple states",
+      "Excel and data analysis for compliance reporting"
+    ],
+    "highlights": [
+      "DLA Piper is one of the largest law firms in the world",
+      "High-profile compliance role with firm-wide impact",
+      "Legal industry experience is a premium skill"
+    ],
+    "tags": ["HR", "Compliance", "Legal", "Senior"]
+  }
+]

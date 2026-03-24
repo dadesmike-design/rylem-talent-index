@@ -53,7 +53,7 @@
       <div class="stat"><span class="stat-num">18</span><span class="stat-label">Years Placing Talent</span></div>
       <div class="stat"><span class="stat-num">100K+</span><span class="stat-label">Candidates in Network</span></div>
       <div class="stat"><span class="stat-num">24hr</span><span class="stat-label">Avg. Submission Time</span></div>
-      <div class="stat"><span class="stat-num">6</span><span class="stat-label">Practice Areas</span></div>
+      <div class="stat"><span class="stat-num" id="stat-roles">19</span><span class="stat-label">Active Openings</span></div>
     </div>
   </div>
 </div>
@@ -66,40 +66,20 @@
       <h2>Open Roles</h2>
       <p>These aren't reposted job board listings. Each role is actively being filled right now.</p>
     </div>
-    <div class="card-grid col-3">
-      <a href="jobs/executive-assistant-amazon.html" class="card" style="text-decoration:none; color:inherit;">
-        <div class="card-icon">📋</div>
-        <h3>Executive Assistant</h3>
-        <p>Support senior leadership at a Fortune 500 tech company. Complex calendaring, executive travel, and cross-functional coordination.</p>
-        <div class="card-meta">
-          <span>💰 $35–$55/hr</span>
-          <span>📍 Hybrid / Remote</span>
-          <span>📄 Contract</span>
-        </div>
-        <span class="card-link">View Details →</span>
-      </a>
-      <a href="jobs/financial-analyst-microsoft.html" class="card" style="text-decoration:none; color:inherit;">
-        <div class="card-icon">📊</div>
-        <h3>Financial Analyst</h3>
-        <p>Drive financial planning and analysis for a global technology leader. Budget modeling, variance analysis, and executive reporting.</p>
-        <div class="card-meta">
-          <span>💰 $45–$70/hr</span>
-          <span>📍 Hybrid</span>
-          <span>📄 Contract</span>
-        </div>
-        <span class="card-link">View Details →</span>
-      </a>
-      <a href="jobs/aws-cloud-engineer.html" class="card" style="text-decoration:none; color:inherit;">
-        <div class="card-icon">☁️</div>
-        <h3>AWS Cloud Engineer</h3>
-        <p>Design and manage cloud infrastructure for an enterprise environment. AWS, Terraform, CI/CD pipelines, and security best practices.</p>
-        <div class="card-meta">
-          <span>💰 $65–$95/hr</span>
-          <span>📍 Remote</span>
-          <span>📄 Contract</span>
-        </div>
-        <span class="card-link">View Details →</span>
-      </a>
+
+    <!-- FILTERS -->
+    <div class="filters" id="filters">
+      <button class="filter-btn active" data-filter="all">All Roles</button>
+      <button class="filter-btn" data-filter="IT">IT & Engineering</button>
+      <button class="filter-btn" data-filter="Finance">Finance</button>
+      <button class="filter-btn" data-filter="Marketing">Marketing</button>
+      <button class="filter-btn" data-filter="HR">HR</button>
+    </div>
+    <div class="jobs-count" id="jobs-count"></div>
+
+    <div class="card-grid col-3" id="jobs-grid">
+      <!-- Jobs loaded dynamically from data/jobs.json -->
+      <div class="loading-state">Loading opportunities...</div>
     </div>
   </div>
 </section>
@@ -198,5 +178,63 @@
 </footer>
 
 <script src="assets/script.js"></script>
+<script>
+// Dynamic job loading from JSON
+(function() {
+  const grid = document.getElementById('jobs-grid');
+  const countEl = document.getElementById('jobs-count');
+  let allJobs = [];
+  let activeFilter = 'all';
+
+  fetch('data/jobs.json')
+    .then(r => r.json())
+    .then(jobs => {
+      allJobs = jobs;
+      renderJobs(jobs);
+      setupFilters();
+    })
+    .catch(() => {
+      grid.innerHTML = '<p style="text-align:center;color:#6b7280;grid-column:1/-1;">Unable to load jobs. Please try again later.</p>';
+    });
+
+  function renderJobs(jobs) {
+    if (!jobs.length) {
+      grid.innerHTML = '<p style="text-align:center;color:#6b7280;grid-column:1/-1;">No roles match this filter. Check back soon — we add new roles daily.</p>';
+      countEl.textContent = '';
+      return;
+    }
+    countEl.textContent = jobs.length + ' open role' + (jobs.length !== 1 ? 's' : '');
+    grid.innerHTML = jobs.map(job => `
+      <a href="jobs/detail.html?id=${job.id}" class="card" style="text-decoration:none;color:inherit;">
+        <div class="card-icon">${job.icon}</div>
+        <div class="card-company">${job.company}</div>
+        <h3>${job.title}</h3>
+        <p>${job.description.length > 140 ? job.description.slice(0, 140) + '…' : job.description}</p>
+        <div class="card-meta">
+          <span>💰 ${job.salary}</span>
+          <span>📍 ${job.locationType}</span>
+          <span>📄 ${job.type}</span>
+        </div>
+        <div class="card-tags">
+          ${job.tags.map(t => '<span class="card-tag">' + t + '</span>').join('')}
+        </div>
+        <span class="card-link">View Details →</span>
+      </a>
+    `).join('');
+  }
+
+  function setupFilters() {
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        activeFilter = this.dataset.filter;
+        const filtered = activeFilter === 'all' ? allJobs : allJobs.filter(j => j.vertical === activeFilter);
+        renderJobs(filtered);
+      });
+    });
+  }
+})();
+</script>
 </body>
 </html>
